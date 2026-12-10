@@ -1,0 +1,29 @@
+# Environment variables (never commit real API keys)
+.env
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Streamlit local cache/secrets
+.streamlit/secrets.toml
+
+# Temporary and OS files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
